@@ -1,13 +1,12 @@
 // mi primer programa en cpp
 
-#include<iostream>
+#include <iostream>
 
 using namespace std;
 
-int main(){
+int main() {
 
-  cout<<"hols mundo :D"<<endl;
-
+  cout << "hols mundo :D" << endl;
 
   return 0;
 }
