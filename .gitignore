@@ -1,0 +1,6 @@
+#Ignorar todos los compilados
+programa
+*.out 
+*.o 
+*.exe 
+
